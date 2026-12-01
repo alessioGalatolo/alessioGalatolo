@@ -22,8 +22,8 @@
 
 ## 📚 Recent Publications
 <!-- START_SCHOLAR -->
+- 📄 [Contrastive Activation-Guided Zeroth-Order Preference Optimisation for Memory-Efficient LLM Alignment](https://scholar.google.com/citations?view_op=view_citation&hl=sv&user=Wyw_fPIAAAAJ&pagesize=8&sortby=pubdate&citation_for_view=Wyw_fPIAAAAJ:Se3iqnhoufwC) (arXiv preprint arXiv:2611.20635, 2026, 2026)
 - 📄 [The Hidden Cost of Personality: How Conditioning Methods Disrupt Gesture Generation in Small Language Models](https://scholar.google.com/citations?view_op=view_citation&hl=sv&user=Wyw_fPIAAAAJ&pagesize=8&sortby=pubdate&citation_for_view=Wyw_fPIAAAAJ:UebtZRa9Y70C) (Proceedings of the 1st Workshop on Multimodal Interaction in Face-to-Face …, 2026, 2026)
 - 📄 [Low-Resource Preference Adaptation of LLMs via Activation-Based Label Propagation](https://scholar.google.com/citations?view_op=view_citation&hl=sv&user=Wyw_fPIAAAAJ&pagesize=8&sortby=pubdate&citation_for_view=Wyw_fPIAAAAJ:roLk4NBRz8UC) (EMNLP Main, 2026, 2026)
 - 📄 [Lightweight Visual Reasoning for Socially-Aware Robots](https://scholar.google.com/citations?view_op=view_citation&hl=sv&user=Wyw_fPIAAAAJ&pagesize=8&sortby=pubdate&citation_for_view=Wyw_fPIAAAAJ:LkGwnXOMwfcC) (ICRA 26, 2026, 2026)
-- 📄 [Beyond Ethical Alignment: Evaluating LLMs as Artificial Moral Assistants](https://scholar.google.com/citations?view_op=view_citation&hl=sv&user=Wyw_fPIAAAAJ&pagesize=8&sortby=pubdate&citation_for_view=Wyw_fPIAAAAJ:YsMSGLbcyi4C) (European Conference on Artificial Intelligence (ECAI) 413, 1213 - 1220, 2025, 2025)
 <!-- END_SCHOLAR -->
